@@ -1,0 +1,1 @@
+"use strict";var cocos_v2=require("./cocos_v2"),laya=require("./laya"),normal=require("./normal"),pack=require("./pack"),wasm=require("./wasm"),cocoscreator=require("./cocoscreator"),egret=require("./egret"),unity=require("./unity");module.exports={laya:laya,normal:normal,pack:pack,cocos_v2:cocos_v2,egret:egret,cocoscreator:cocoscreator,unity:unity,wasm:wasm};

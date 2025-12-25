@@ -1,0 +1,25 @@
+{
+  "name": "paper-home-index",
+  "deps": [],
+  "uuids": [
+    "d2294247-62bb-4c7b-b368-e42f2aec3390"
+  ],
+  "paths": {
+    "d2294247-62bb-4c7b-b368-e42f2aec3390": [
+      "PaperHomeIndex",
+      "cc.Prefab",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

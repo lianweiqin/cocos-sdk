@@ -1,0 +1,25 @@
+{
+  "name": "app-manager",
+  "deps": [],
+  "uuids": [
+    "989cf1cf-2ee5-4329-8df4-b9b3eb3196f2"
+  ],
+  "paths": {
+    "989cf1cf-2ee5-4329-8df4-b9b3eb3196f2": [
+      "api/ApiManager",
+      "cc.Prefab",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

@@ -1,0 +1,37 @@
+{
+  "name": "page-home-res",
+  "deps": [],
+  "uuids": [
+    "ee95c149-0dd3-4459-b24f-26d27f26b720",
+    "ee95c149-0dd3-4459-b24f-26d27f26b720@6c48a",
+    "ee95c149-0dd3-4459-b24f-26d27f26b720@f9941"
+  ],
+  "paths": {
+    "ee95c149-0dd3-4459-b24f-26d27f26b720": [
+      "singleColor",
+      "cc.ImageAsset",
+      1
+    ],
+    "ee95c149-0dd3-4459-b24f-26d27f26b720@6c48a": [
+      "singleColor/texture",
+      "cc.Texture2D",
+      1
+    ],
+    "ee95c149-0dd3-4459-b24f-26d27f26b720@f9941": [
+      "singleColor/spriteFrame",
+      "cc.SpriteFrame",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

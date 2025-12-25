@@ -1,0 +1,37 @@
+{
+  "name": "page-game-res",
+  "deps": [],
+  "uuids": [
+    "790f3faf-56b4-46a5-8b0c-3b52c585f0ca",
+    "790f3faf-56b4-46a5-8b0c-3b52c585f0ca@6c48a",
+    "790f3faf-56b4-46a5-8b0c-3b52c585f0ca@f9941"
+  ],
+  "paths": {
+    "790f3faf-56b4-46a5-8b0c-3b52c585f0ca": [
+      "singleColor",
+      "cc.ImageAsset",
+      1
+    ],
+    "790f3faf-56b4-46a5-8b0c-3b52c585f0ca@6c48a": [
+      "singleColor/texture",
+      "cc.Texture2D",
+      1
+    ],
+    "790f3faf-56b4-46a5-8b0c-3b52c585f0ca@f9941": [
+      "singleColor/spriteFrame",
+      "cc.SpriteFrame",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

@@ -1,0 +1,12 @@
+import { IBuildResult, IWindowsInternalBuildOptions } from './type';
+import { BuilderCache, IBuilder } from '../../@types/protected';
+import * as nativeCommonHook from '../native-common/hooks';
+export declare const onBeforeBuild: typeof nativeCommonHook.onBeforeBuild;
+export declare const onAfterBundleDataTask: typeof nativeCommonHook.onAfterBundleDataTask;
+export declare const onAfterCompressSettings: typeof nativeCommonHook.onAfterCompressSettings;
+export declare const onAfterBuild: typeof nativeCommonHook.onAfterBuild;
+export declare const onBeforeMake: typeof nativeCommonHook.onBeforeMake;
+export declare const make: typeof nativeCommonHook.make;
+export declare const run: typeof nativeCommonHook.run;
+export declare function onAfterInit(this: IBuilder, options: IWindowsInternalBuildOptions, result: IBuildResult, cache: BuilderCache): Promise<void>;
+export declare function onAfterBundleInit(options: IWindowsInternalBuildOptions): Promise<void>;

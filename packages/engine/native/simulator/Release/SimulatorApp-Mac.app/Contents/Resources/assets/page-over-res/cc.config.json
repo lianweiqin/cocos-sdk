@@ -1,0 +1,37 @@
+{
+  "name": "page-over-res",
+  "deps": [],
+  "uuids": [
+    "8793a7d9-7a1d-489a-b8f6-746b19be8f21",
+    "8793a7d9-7a1d-489a-b8f6-746b19be8f21@6c48a",
+    "8793a7d9-7a1d-489a-b8f6-746b19be8f21@f9941"
+  ],
+  "paths": {
+    "8793a7d9-7a1d-489a-b8f6-746b19be8f21": [
+      "singleColor",
+      "cc.ImageAsset",
+      1
+    ],
+    "8793a7d9-7a1d-489a-b8f6-746b19be8f21@6c48a": [
+      "singleColor/texture",
+      "cc.Texture2D",
+      1
+    ],
+    "8793a7d9-7a1d-489a-b8f6-746b19be8f21@f9941": [
+      "singleColor/spriteFrame",
+      "cc.SpriteFrame",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

@@ -1,0 +1,25 @@
+{
+  "name": "page-over",
+  "deps": [],
+  "uuids": [
+    "bb4e18e0-e6f8-4f1a-a4c4-0f0ff2d7fb9e"
+  ],
+  "paths": {
+    "bb4e18e0-e6f8-4f1a-a4c4-0f0ff2d7fb9e": [
+      "PageOver",
+      "cc.Prefab",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

@@ -1,0 +1,66 @@
+{
+  "chunkAliases": {},
+  "exports": {
+    "cc": "cc.js"
+  },
+  "chunkDepGraph": {
+    "cc.js": [
+      "_virtual_cc-B6yJkRPU.js"
+    ],
+    "_virtual_cc-B6yJkRPU.js": [
+      "bullet.release.wasm-Cr7vvUey.js",
+      "bullet.release.wasm-DTnpn7Hg.js",
+      "bullet.release.asm-s2manHQW.js",
+      "spine.wasm-Cr7vvUey.js",
+      "spine-DTnpn7Hg.js",
+      "spine.asm-DUdycu0G.js",
+      "spine.js-ByRF9x6s.js"
+    ],
+    "bullet.release.wasm-Cr7vvUey.js": [],
+    "bullet.release.wasm-DTnpn7Hg.js": [],
+    "bullet.release.asm-s2manHQW.js": [
+      "_virtual_cc-B6yJkRPU.js"
+    ],
+    "spine.wasm-Cr7vvUey.js": [],
+    "spine-DTnpn7Hg.js": [],
+    "spine.asm-DUdycu0G.js": [],
+    "spine.js-ByRF9x6s.js": []
+  },
+  "assetDepGraph": {
+    "cc.js": [],
+    "_virtual_cc-B6yJkRPU.js": [],
+    "bullet.release.wasm-Cr7vvUey.js": [],
+    "bullet.release.wasm-DTnpn7Hg.js": [],
+    "bullet.release.asm-s2manHQW.js": [],
+    "spine.wasm-Cr7vvUey.js": [],
+    "spine-DTnpn7Hg.js": [],
+    "spine.asm-DUdycu0G.js": [],
+    "spine.js-ByRF9x6s.js": [
+      "assets/spine.js.mem-pbmhlDdv.bin"
+    ]
+  },
+  "hasCriticalWarns": false,
+  "dependencyGraph": {
+    "cc.js": [
+      "_virtual_cc-B6yJkRPU.js"
+    ],
+    "_virtual_cc-B6yJkRPU.js": [
+      "bullet.release.wasm-Cr7vvUey.js",
+      "bullet.release.wasm-DTnpn7Hg.js",
+      "bullet.release.asm-s2manHQW.js",
+      "spine.wasm-Cr7vvUey.js",
+      "spine-DTnpn7Hg.js",
+      "spine.asm-DUdycu0G.js",
+      "spine.js-ByRF9x6s.js"
+    ],
+    "bullet.release.wasm-Cr7vvUey.js": [],
+    "bullet.release.wasm-DTnpn7Hg.js": [],
+    "bullet.release.asm-s2manHQW.js": [
+      "_virtual_cc-B6yJkRPU.js"
+    ],
+    "spine.wasm-Cr7vvUey.js": [],
+    "spine-DTnpn7Hg.js": [],
+    "spine.asm-DUdycu0G.js": [],
+    "spine.js-ByRF9x6s.js": []
+  }
+}

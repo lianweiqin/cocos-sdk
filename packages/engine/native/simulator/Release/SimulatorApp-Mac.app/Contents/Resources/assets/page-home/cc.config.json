@@ -1,0 +1,25 @@
+{
+  "name": "page-home",
+  "deps": [],
+  "uuids": [
+    "8c66fe2e-5a71-4a0c-9ded-37b14630a8dd"
+  ],
+  "paths": {
+    "8c66fe2e-5a71-4a0c-9ded-37b14630a8dd": [
+      "PageHome",
+      "cc.Prefab",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

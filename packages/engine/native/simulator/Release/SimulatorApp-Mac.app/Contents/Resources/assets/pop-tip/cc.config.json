@@ -1,0 +1,25 @@
+{
+  "name": "pop-tip",
+  "deps": [],
+  "uuids": [
+    "9702d80b-ded0-42fa-addd-2c1695269330"
+  ],
+  "paths": {
+    "9702d80b-ded0-42fa-addd-2c1695269330": [
+      "PopTip",
+      "cc.Prefab",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

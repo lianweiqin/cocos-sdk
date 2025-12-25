@@ -1,0 +1,53 @@
+{
+  "chunkAliases": {},
+  "exports": {
+    "cc": "cc.js"
+  },
+  "chunkDepGraph": {
+    "cc.js": [
+      "_virtual_cc-hbtdvQP3.js"
+    ],
+    "_virtual_cc-hbtdvQP3.js": [
+      "spine.wasm-BzP51C6N.js",
+      "spine-Ccse0khc.js",
+      "spine.asm-DUdycu0G.js",
+      "spine.js-ByRF9x6s.js"
+    ],
+    "spine.wasm-BzP51C6N.js": [
+      "_virtual_cc-hbtdvQP3.js"
+    ],
+    "spine-Ccse0khc.js": [],
+    "spine.asm-DUdycu0G.js": [],
+    "spine.js-ByRF9x6s.js": []
+  },
+  "assetDepGraph": {
+    "cc.js": [],
+    "_virtual_cc-hbtdvQP3.js": [],
+    "spine.wasm-BzP51C6N.js": [],
+    "spine-Ccse0khc.js": [
+      "assets/spine-CC34fKUR.wasm"
+    ],
+    "spine.asm-DUdycu0G.js": [],
+    "spine.js-ByRF9x6s.js": [
+      "assets/spine.js.mem-pbmhlDdv.bin"
+    ]
+  },
+  "hasCriticalWarns": false,
+  "dependencyGraph": {
+    "cc.js": [
+      "_virtual_cc-hbtdvQP3.js"
+    ],
+    "_virtual_cc-hbtdvQP3.js": [
+      "spine.wasm-BzP51C6N.js",
+      "spine-Ccse0khc.js",
+      "spine.asm-DUdycu0G.js",
+      "spine.js-ByRF9x6s.js"
+    ],
+    "spine.wasm-BzP51C6N.js": [
+      "_virtual_cc-hbtdvQP3.js"
+    ],
+    "spine-Ccse0khc.js": [],
+    "spine.asm-DUdycu0G.js": [],
+    "spine.js-ByRF9x6s.js": []
+  }
+}

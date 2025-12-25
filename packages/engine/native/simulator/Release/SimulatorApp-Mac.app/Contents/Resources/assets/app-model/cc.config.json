@@ -1,0 +1,17 @@
+{
+  "name": "app-model",
+  "deps": [],
+  "uuids": [],
+  "paths": {},
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

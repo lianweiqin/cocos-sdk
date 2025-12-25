@@ -1,0 +1,106 @@
+{
+  "_from": "@oppo-minigame/cli",
+  "_id": "@oppo-minigame/cli@2.1.2",
+  "_inBundle": false,
+  "_integrity": "sha512-tM4jw1xWP7JWgtvJPHhq0afLy9LAEzdjnV+uOctpJjN0yBkxWFSwEszMccfp4wlIGDTPx+yW73wAt/2Egk1rZQ==",
+  "_location": "/@oppo-minigame/cli",
+  "_phantomChildren": {},
+  "_requested": {
+    "type": "tag",
+    "registry": true,
+    "raw": "@oppo-minigame/cli",
+    "name": "@oppo-minigame/cli",
+    "escapedName": "@oppo-minigame%2fcli",
+    "scope": "@oppo-minigame",
+    "rawSpec": "",
+    "saveSpec": null,
+    "fetchSpec": "latest"
+  },
+  "_requiredBy": [
+    "#USER",
+    "/"
+  ],
+  "_resolved": "https://registry.npmmirror.com/@oppo-minigame/cli/-/cli-2.1.2.tgz",
+  "_shasum": "5eb43ebe5abfdd343840b55c8955692bfbbe6362",
+  "_spec": "@oppo-minigame/cli",
+  "_where": "F:\\desk\\oppo\\212release",
+  "author": {
+    "name": "oppominigame",
+    "email": "oppominigame@oppo.com"
+  },
+  "bin": {
+    "quickgame": "lib/bin/quickgame"
+  },
+  "bugs": {
+    "url": "https://github.com/oppominigame/issues"
+  },
+  "bundleDependencies": false,
+  "dependencies": {
+    "@babel/plugin-transform-runtime": "^7.16.0",
+    "@babel/preset-env": "^7.16.0",
+    "assemblyscript": "^0.19.18",
+    "babel-core": "^6.26.3",
+    "babel-preset-env": "^1.7.0",
+    "babelify": "^8.0.0",
+    "browserify": "^16.2.2",
+    "chalk": "^2.4.1",
+    "commander": "^2.15.1",
+    "fs-extra": "^6.0.1",
+    "globby": "^8.0.1",
+    "gulp": "^4.0.2",
+    "gulp-babel": "^8.0.0",
+    "gulp-eslint": "^6.0.0",
+    "gulp-if": "^3.0.0",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-terser": "^2.1.0",
+    "gulp-uglify": "^3.0.2",
+    "jsrsasign": "^7.1.2",
+    "jszip": "^3.1.5",
+    "qrcode-terminal": "^0.12.0",
+    "replace": "^1.2.1",
+    "shelljs": "^0.8.2",
+    "spark-md5": "^3.0.1",
+    "uglifyify": "^5.0.1",
+    "vinyl-buffer": "^1.0.1",
+    "vinyl-source-stream": "^2.0.0"
+  },
+  "deprecated": false,
+  "description": "Command line interface for rapid OPPO minigame development ",
+  "devDependencies": {
+    "del": "^6.0.0",
+    "jest-cli": "^27.3.1",
+    "plugin-error": "^1.0.1",
+    "pump": "^3.0.0"
+  },
+  "files": [
+    "lib",
+    "laya",
+    "egret",
+    "sign",
+    "tpl",
+    "package-lock.json",
+    "package.json",
+    "README.md"
+  ],
+  "homepage": "https://activity-cdo.heytapimage.com/cdo-activity/static/201810/26/quickgame/documentation/#/",
+  "keywords": [
+    "OPPO",
+    "minigame",
+    "cli"
+  ],
+  "license": "MIT",
+  "name": "@oppo-minigame/cli",
+  "preferGlobal": true,
+  "private": false,
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "npx gulp --dev",
+    "dev": "npx gulp watch --dev",
+    "publish": "npm run release && npm publish",
+    "release": "npx gulp"
+  },
+  "version": "2.1.2"
+}

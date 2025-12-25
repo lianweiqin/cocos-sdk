@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.compileEngine = compileEngine;
+const compiler_1 = require("./core/compiler");
+/**
+ * 根据路径编译引擎
+ * @param path
+ */
+async function compileEngine(path) {
+    const compiler = compiler_1.EngineCompiler.create(path);
+    await compiler.clear();
+    await compiler.compileEngine(path, true);
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiaW5kZXguanMiLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyIuLi9zcmMvaW5kZXgudHMiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6Ijs7QUFNQSxzQ0FJQztBQVZELDhDQUFpRDtBQUVqRDs7O0dBR0c7QUFDSSxLQUFLLFVBQVUsYUFBYSxDQUFDLElBQVk7SUFDNUMsTUFBTSxRQUFRLEdBQUcseUJBQWMsQ0FBQyxNQUFNLENBQUMsSUFBSSxDQUFDLENBQUM7SUFDN0MsTUFBTSxRQUFRLENBQUMsS0FBSyxFQUFFLENBQUM7SUFDdkIsTUFBTSxRQUFRLENBQUMsYUFBYSxDQUFDLElBQUksRUFBRSxJQUFJLENBQUMsQ0FBQztBQUM3QyxDQUFDIiwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHsgRW5naW5lQ29tcGlsZXIgfSBmcm9tICcuL2NvcmUvY29tcGlsZXInO1xuXG4vKipcbiAqIOagueaNrui3r+W+hOe8luivkeW8leaTjlxuICogQHBhcmFtIHBhdGhcbiAqL1xuZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGNvbXBpbGVFbmdpbmUocGF0aDogc3RyaW5nKSB7XG4gICAgY29uc3QgY29tcGlsZXIgPSBFbmdpbmVDb21waWxlci5jcmVhdGUocGF0aCk7XG4gICAgYXdhaXQgY29tcGlsZXIuY2xlYXIoKTtcbiAgICBhd2FpdCBjb21waWxlci5jb21waWxlRW5naW5lKHBhdGgsIHRydWUpO1xufVxuIl19

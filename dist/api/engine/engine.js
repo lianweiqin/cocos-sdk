@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.EngineApi = void 0;
+class EngineApi {
+}
+exports.EngineApi = EngineApi;
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiZW5naW5lLmpzIiwic291cmNlUm9vdCI6IiIsInNvdXJjZXMiOlsiLi4vLi4vLi4vc3JjL2FwaS9lbmdpbmUvZW5naW5lLnRzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiI7OztBQUNBLE1BQWEsU0FBUztDQUdyQjtBQUhELDhCQUdDIiwic291cmNlc0NvbnRlbnQiOlsiXG5leHBvcnQgY2xhc3MgRW5naW5lQXBpIHtcblxuICAgIC8vIFRPRE8g5pSv5oyB5p+l6K+iIGVuZ2luZSDphY3nva4g55qEIEFQSVxufSJdfQ==

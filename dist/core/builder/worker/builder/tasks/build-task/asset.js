@@ -1,0 +1,26 @@
+'use strict';
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.title = void 0;
+exports.handle = handle;
+const fs_extra_1 = require("fs-extra");
+const path_1 = require("path");
+const utils_1 = __importDefault(require("../../../../../base/utils"));
+const builder_config_1 = require("../../../../share/builder-config");
+exports.title = 'Build Assets';
+async function handle(options, result, cache) {
+    this.updateProcess('Build bundles...');
+    await this.bundleManager.buildAsset();
+    // 生成 effect.bin
+    if (options.includeModules.includes('custom-pipeline')) {
+        const file = (0, path_1.join)(builder_config_1.BuildGlobalInfo.projectTempDir, 'asset-db/effect/effect.bin');
+        result.paths.effectBin = (0, path_1.join)((0, path_1.dirname)(result.paths.settings), 'effect.bin');
+        await (0, fs_extra_1.copyFile)(file, result.paths.effectBin);
+        options.md5CacheOptions.excludes.push(utils_1.default.Path.relative(result.paths.dir, result.paths.effectBin));
+    }
+    // 输出 bundle 文件夹内容
+    await this.bundleManager.outputBundle();
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiYXNzZXQuanMiLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyIuLi8uLi8uLi8uLi8uLi8uLi8uLi9zcmMvY29yZS9idWlsZGVyL3dvcmtlci9idWlsZGVyL3Rhc2tzL2J1aWxkLXRhc2svYXNzZXQudHMiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUEsWUFBWSxDQUFDOzs7Ozs7QUFZYix3QkFjQztBQXhCRCx1Q0FBb0M7QUFDcEMsK0JBQXFDO0FBSXJDLHNFQUE4QztBQUM5QyxxRUFBbUU7QUFFdEQsUUFBQSxLQUFLLEdBQUcsY0FBYyxDQUFDO0FBRTdCLEtBQUssVUFBVSxNQUFNLENBQWlCLE9BQThCLEVBQUUsTUFBMkIsRUFBRSxLQUF3QjtJQUM5SCxJQUFJLENBQUMsYUFBYSxDQUFDLGtCQUFrQixDQUFDLENBQUM7SUFDdkMsTUFBTSxJQUFJLENBQUMsYUFBYSxDQUFDLFVBQVUsRUFBRSxDQUFDO0lBRXRDLGdCQUFnQjtJQUNoQixJQUFJLE9BQU8sQ0FBQyxjQUFjLENBQUMsUUFBUSxDQUFDLGlCQUFpQixDQUFDLEVBQUUsQ0FBQztRQUNyRCxNQUFNLElBQUksR0FBRyxJQUFBLFdBQUksRUFBQyxnQ0FBZSxDQUFDLGNBQWMsRUFBRSw0QkFBNEIsQ0FBQyxDQUFDO1FBQ2hGLE1BQU0sQ0FBQyxLQUFLLENBQUMsU0FBUyxHQUFHLElBQUEsV0FBSSxFQUFDLElBQUEsY0FBTyxFQUFDLE1BQU0sQ0FBQyxLQUFLLENBQUMsUUFBUSxDQUFDLEVBQUUsWUFBWSxDQUFDLENBQUM7UUFDNUUsTUFBTSxJQUFBLG1CQUFRLEVBQUMsSUFBSSxFQUFFLE1BQU0sQ0FBQyxLQUFLLENBQUMsU0FBUyxDQUFDLENBQUM7UUFDN0MsT0FBTyxDQUFDLGVBQWUsQ0FBQyxRQUFRLENBQUMsSUFBSSxDQUFDLGVBQUssQ0FBQyxJQUFJLENBQUMsUUFBUSxDQUFDLE1BQU0sQ0FBQyxLQUFLLENBQUMsR0FBRyxFQUFFLE1BQU0sQ0FBQyxLQUFLLENBQUMsU0FBUyxDQUFDLENBQUMsQ0FBQztJQUN6RyxDQUFDO0lBRUQsa0JBQWtCO0lBQ2xCLE1BQU0sSUFBSSxDQUFDLGFBQWEsQ0FBQyxZQUFZLEVBQUUsQ0FBQztBQUM1QyxDQUFDIiwic291cmNlc0NvbnRlbnQiOlsiJ3VzZSBzdHJpY3QnO1xuXG5pbXBvcnQgeyBjb3B5RmlsZSB9IGZyb20gJ2ZzLWV4dHJhJztcbmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICdwYXRoJztcbmltcG9ydCB7IEJ1aWxkZXJBc3NldENhY2hlIH0gZnJvbSAnLi4vLi4vbWFuYWdlci9hc3NldCc7XG5pbXBvcnQgeyBJbnRlcm5hbEJ1aWxkUmVzdWx0IH0gZnJvbSAnLi4vLi4vbWFuYWdlci9idWlsZC1yZXN1bHQnO1xuaW1wb3J0IHsgSUJ1aWxkZXIsIElJbnRlcm5hbEJ1aWxkT3B0aW9ucyB9IGZyb20gJy4uLy4uLy4uLy4uL0B0eXBlcy9wcm90ZWN0ZWQnO1xuaW1wb3J0IHV0aWxzIGZyb20gJy4uLy4uLy4uLy4uLy4uL2Jhc2UvdXRpbHMnO1xuaW1wb3J0IHsgQnVpbGRHbG9iYWxJbmZvIH0gZnJvbSAnLi4vLi4vLi4vLi4vc2hhcmUvYnVpbGRlci1jb25maWcnO1xuXG5leHBvcnQgY29uc3QgdGl0bGUgPSAnQnVpbGQgQXNzZXRzJztcblxuZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGhhbmRsZSh0aGlzOiBJQnVpbGRlciwgb3B0aW9uczogSUludGVybmFsQnVpbGRPcHRpb25zLCByZXN1bHQ6IEludGVybmFsQnVpbGRSZXN1bHQsIGNhY2hlOiBCdWlsZGVyQXNzZXRDYWNoZSkge1xuICAgIHRoaXMudXBkYXRlUHJvY2VzcygnQnVpbGQgYnVuZGxlcy4uLicpO1xuICAgIGF3YWl0IHRoaXMuYnVuZGxlTWFuYWdlci5idWlsZEFzc2V0KCk7XG5cbiAgICAvLyDnlJ/miJAgZWZmZWN0LmJpblxuICAgIGlmIChvcHRpb25zLmluY2x1ZGVNb2R1bGVzLmluY2x1ZGVzKCdjdXN0b20tcGlwZWxpbmUnKSkge1xuICAgICAgICBjb25zdCBmaWxlID0gam9pbihCdWlsZEdsb2JhbEluZm8ucHJvamVjdFRlbXBEaXIsICdhc3NldC1kYi9lZmZlY3QvZWZmZWN0LmJpbicpO1xuICAgICAgICByZXN1bHQucGF0aHMuZWZmZWN0QmluID0gam9pbihkaXJuYW1lKHJlc3VsdC5wYXRocy5zZXR0aW5ncyksICdlZmZlY3QuYmluJyk7XG4gICAgICAgIGF3YWl0IGNvcHlGaWxlKGZpbGUsIHJlc3VsdC5wYXRocy5lZmZlY3RCaW4pO1xuICAgICAgICBvcHRpb25zLm1kNUNhY2hlT3B0aW9ucy5leGNsdWRlcy5wdXNoKHV0aWxzLlBhdGgucmVsYXRpdmUocmVzdWx0LnBhdGhzLmRpciwgcmVzdWx0LnBhdGhzLmVmZmVjdEJpbikpO1xuICAgIH1cblxuICAgIC8vIOi+k+WHuiBidW5kbGUg5paH5Lu25aS55YaF5a65XG4gICAgYXdhaXQgdGhpcy5idW5kbGVNYW5hZ2VyLm91dHB1dEJ1bmRsZSgpO1xufVxuIl19

@@ -1,0 +1,25 @@
+{
+  "name": "paper-game-index",
+  "deps": [],
+  "uuids": [
+    "16063737-2dcd-41d1-a334-efa61a0182f6"
+  ],
+  "paths": {
+    "16063737-2dcd-41d1-a334-efa61a0182f6": [
+      "PaperGameIndex",
+      "cc.Prefab",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}

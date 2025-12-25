@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const BuildErrorMap = {
+    [37 /* BuildExitCode.BUILD_BUSY */]: '其他构建正在运行中，请稍后再试',
+    [34 /* BuildExitCode.BUILD_FAILED */]: '构建失败，请参考错误日志排查错误原因',
+    [32 /* BuildExitCode.PARAM_ERROR */]: '构建参数错误，请参考错误日志调整构建参数后重试',
+    [50 /* BuildExitCode.UNKNOWN_ERROR */]: '未知错误，请联系 cocos 官方',
+};
+exports.default = BuildErrorMap;
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiZXJyb3ItbWFwLmpzIiwic291cmNlUm9vdCI6IiIsInNvdXJjZXMiOlsiLi4vLi4vLi4vc3JjL2NvcmUvYnVpbGRlci9lcnJvci1tYXAudHMiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6Ijs7QUFFQSxNQUFNLGFBQWEsR0FBRztJQUNsQixtQ0FBMEIsRUFBRSxpQkFBaUI7SUFDN0MscUNBQTRCLEVBQUUsb0JBQW9CO0lBQ2xELG9DQUEyQixFQUFFLHlCQUF5QjtJQUN0RCxzQ0FBNkIsRUFBRSxtQkFBbUI7Q0FDckQsQ0FBQTtBQUVELGtCQUFlLGFBQWEsQ0FBQyIsInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7IEJ1aWxkRXhpdENvZGUgfSBmcm9tIFwiLi9AdHlwZXMvcHJpdmF0ZVwiO1xuXG5jb25zdCBCdWlsZEVycm9yTWFwID0ge1xuICAgIFtCdWlsZEV4aXRDb2RlLkJVSUxEX0JVU1ldOiAn5YW25LuW5p6E5bu65q2j5Zyo6L+Q6KGM5Lit77yM6K+356iN5ZCO5YaN6K+VJyxcbiAgICBbQnVpbGRFeGl0Q29kZS5CVUlMRF9GQUlMRURdOiAn5p6E5bu65aSx6LSl77yM6K+35Y+C6ICD6ZSZ6K+v5pel5b+X5o6S5p+l6ZSZ6K+v5Y6f5ZugJyxcbiAgICBbQnVpbGRFeGl0Q29kZS5QQVJBTV9FUlJPUl06ICfmnoTlu7rlj4LmlbDplJnor6/vvIzor7flj4LogIPplJnor6/ml6Xlv5fosIPmlbTmnoTlu7rlj4LmlbDlkI7ph43or5UnLFxuICAgIFtCdWlsZEV4aXRDb2RlLlVOS05PV05fRVJST1JdOiAn5pyq55+l6ZSZ6K+v77yM6K+36IGU57O7IGNvY29zIOWumOaWuScsXG59XG5cbmV4cG9ydCBkZWZhdWx0IEJ1aWxkRXJyb3JNYXA7Il19

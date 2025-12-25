@@ -1,0 +1,37 @@
+{
+  "name": "paper-game-index-res",
+  "deps": [],
+  "uuids": [
+    "e69f8ac7-fa18-48d8-a4b7-2aab3478002b",
+    "e69f8ac7-fa18-48d8-a4b7-2aab3478002b@6c48a",
+    "e69f8ac7-fa18-48d8-a4b7-2aab3478002b@f9941"
+  ],
+  "paths": {
+    "e69f8ac7-fa18-48d8-a4b7-2aab3478002b": [
+      "singleColor",
+      "cc.ImageAsset",
+      1
+    ],
+    "e69f8ac7-fa18-48d8-a4b7-2aab3478002b@6c48a": [
+      "singleColor/texture",
+      "cc.Texture2D",
+      1
+    ],
+    "e69f8ac7-fa18-48d8-a4b7-2aab3478002b@f9941": [
+      "singleColor/spriteFrame",
+      "cc.SpriteFrame",
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {},
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": true,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {}
+}
